@@ -267,5 +267,3 @@ This project teaches:
 ## 👨‍💻 Author
 
 - GitHub: [@akkassymb](https://github.com/akkassymb)
-- GitHub: [@daarapbek](https://github.com/daarapbek)
-
